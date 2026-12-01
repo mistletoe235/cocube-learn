@@ -1,16 +1,16 @@
 {
-  "latestVersion": "1.8.0",
+  "latestVersion": "1.9.4",
   "apkUrl": "https://wiki.cocube.fun/app/apk",
   "releaseNotes": {
     "cn": [
-      "更新 MicroBlocks 与 VM：VM 396",
-      "改进 Android USB 有线连接、断开和重连稳定性",
-      "改进 Android 文件打开与保存体验"
+      "可在经典积木编程和图标编程之间切换，补齐图标编程的繁中和西语文案。",
+      "改善积木参数输入和横屏键盘布局，支持通过系统文件选择器保存项目和积木图片。",
+      "更新 CoCube 运动积木和示例，改善小车离开定位垫时的停止行为。"
     ],
     "en": [
-      "Update MicroBlocks and VM: VM 396",
-      "Improve Android USB connection, disconnect, and reconnect reliability",
-      "Improve Android file open and save experience"
+      "Switch between classic blocks and icon coding, with improved Traditional Chinese and Spanish labels.",
+      "Improved block input and landscape keyboard layout. Save projects and block images using Android’s file picker.",
+      "Updated CoCube motion blocks and examples to improve how the robot stops when it leaves the positioning mat."
     ]
   },
   "forceUpdate": false
