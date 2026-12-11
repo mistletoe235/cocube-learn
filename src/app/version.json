@@ -1,16 +1,18 @@
 {
-  "latestVersion": "1.9.4",
+  "latestVersion": "2.0.3",
   "apkUrl": "https://wiki.cocube.fun/app/apk",
   "releaseNotes": {
     "cn": [
-      "可在经典积木编程和图标编程之间切换，补齐图标编程的繁中和西语文案。",
-      "改善积木参数输入和横屏键盘布局，支持通过系统文件选择器保存项目和积木图片。",
-      "更新 CoCube 运动积木和示例，改善小车离开定位垫时的停止行为。"
+      "积木编程升级至新版 MicroBlocks，图标编程新增 Dino 支持。",
+      "修复部分安卓手机启动后一直显示加载画面的问题。",
+      "修复「更多功能」中活动的 CoCube 连接和返回问题。",
+      "使用较旧系统 WebView 的设备可能需要先更新 Android System WebView。"
     ],
     "en": [
-      "Switch between classic blocks and icon coding, with improved Traditional Chinese and Spanish labels.",
-      "Improved block input and landscape keyboard layout. Save projects and block images using Android’s file picker.",
-      "Updated CoCube motion blocks and examples to improve how the robot stops when it leaves the positioning mat."
+      "Updated the MicroBlocks editor and added Dino support to icon coding.",
+      "Fixed an issue that left some Android phones stuck on the loading screen.",
+      "Fixed CoCube connection and back navigation in More Features activities.",
+      "Devices with an older WebView may need to update Android System WebView first."
     ]
   },
   "forceUpdate": false
