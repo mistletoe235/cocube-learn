@@ -31,7 +31,7 @@
     <h1 id="main-title">正在准备下载...</h1>
     <p>
         <span id="manual-tip">如果下载没有自动开始,请</span>
-        <a href="cocube-latest.apk" download="cocube-latest.apk" id="downloadLink">点击这里</a>
+        <a href="https://cocube-learn-9fafad-gadehggkbeb7a4hc.z01.azurefd.net/app/cocube-latest.apk" id="downloadLink">点击这里</a>
         <span id="manual-tip2">手动下载。</span>
     </p>
     
@@ -84,7 +84,6 @@
                 const link = document.getElementById('downloadLink');
                 setTimeout(function() {
                     link.click();
-                    document.getElementById('main-title').textContent = (langMap[lang]?.mainTitle || langMap['en'].mainTitle) + (lang === 'zh' ? '下载已开始' : (lang === 'es' ? 'La descarga ha comenzado.' : 'Download started.'));
                 }, 100);
             }
         };
